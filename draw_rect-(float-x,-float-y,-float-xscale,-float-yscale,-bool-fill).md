@@ -11,6 +11,8 @@ yscale: scale of the rectangle's y <br>
 fill: fill in the rectangle with a colour? <br>
 
 ***
+apart of mathematics collection
+***
 
 Think of this method as an improvement to gamemaker's already existing: draw_rectangle, which makes use of two points. draw_rect imitates the rectangle variable found in C# in which the size of the rectangle must be included. Unfortunately, you cannot instantiate rectangles with this method.
 
